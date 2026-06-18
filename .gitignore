@@ -1,0 +1,19 @@
+# 파이썬
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 가상환경
+.venv/
+venv/
+env/
+
+# 데이터베이스/업로드(로컬 실행 중 생성)
+data/*.db
+data/*.sqlite3
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,7 @@
+# 초록바구니 실행에 필요한 외부 패키지
+# (sqlite3, hashlib, datetime, base64 등은 파이썬 표준 라이브러리라 설치 불필요)
+streamlit>=1.31
+
+# 지도 기능에 사용 (streamlit 설치 시 함께 깔리지만, 직접 import 하므로 명시)
+pandas
+pydeck
